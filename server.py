@@ -4,7 +4,7 @@ Up-Skill Academy — Static Web Server & Gmail SMTP Email API
 Uses Python 3 standard library only (no pip install required).
 
 Usage:
-  python server.py          # Start server at http://localhost:8080
+  python server.py          # Start server at http://localhost:8085
   python server.py --test   # Verify Gmail SMTP login credentials
 """
 
@@ -223,7 +223,7 @@ def main():
         return
 
     cfg = load_env()
-    port = int(cfg.get("PORT", 8080))
+    port = int(cfg.get("PORT", 8085))
     httpd = ThreadingHTTPServer(("0.0.0.0", port), UpSkillHandler)
     print(f"Up-Skill Academy Server running at http://localhost:{port}")
     print(f"Gmail SMTP configured for: {cfg.get('GMAIL_USER')} -> {cfg.get('MAIL_TO')}")
