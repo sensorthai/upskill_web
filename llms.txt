@@ -1,0 +1,84 @@
+# Up-Skill Academy (up-skill.asia)
+
+> Technology Skills for the Future — แพลตฟอร์มและสถาบันฝึกอบรมเทคโนโลยี AI, IoT, Robotics, Innovation และ PDPA สำหรับองค์กร โรงงาน หน่วยงานภาครัฐ และสถานศึกษาในประเทศไทยและเอเชีย
+
+## ภาพรวมองค์กร (Organization Overview)
+- **ชื่อสถาบัน:** Up-Skill Academy (Up-Skill Asia)
+- **เว็บไซต์:** https://up-skill.asia/
+- **แนวคิดหลัก:** Empowering Organizations with AI, IoT & Robotics — Transform Business with AI, IoT & Robotics
+- **ที่ตั้ง:** ย่านลาดพร้าว กรุงเทพมหานคร 10230 ประเทศไทย
+- **ติดต่อ:** hello@up-skill.asia | โทร. 02-118-9450 (จันทร์–ศุกร์ 09:00–18:00 น.)
+- **ความร่วมมือทางวิชาการอย่างเป็นทางการ (Official Academic Partner):** สำนักพัฒนาเทคนิคศึกษา มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ (มจพ.) — http://www.itdikmutnb.com/
+- **การรับรองใบประกาศนียบัตร:** ผู้ผ่านเกณฑ์ได้รับ **Certificate of Completion** จากผู้จัดอบรม และมีความร่วมมือด้าน Corporate Training กับสำนักพัฒนาเทคนิคศึกษา มจพ. (การรับรอง/ออกประกาศนียบัตรร่วมยืนยันและอนุมัติเป็นรายหลักสูตรตามข้อตกลง)
+
+## หลักสูตรอบรมองค์กร 15 หลักสูตร (Corporate AI, IoT, Robotics, PDPA, Cybersecurity & PM Academy)
+รองรับบริษัทเอกชน บริษัทมหาชน โรงงานอุตสาหกรรม และหน่วยงานภาครัฐ (แนะนำ 20–25 คน/รุ่น, อบรม 1 วัน 6 ชม. หรือ 2 วัน 12 ชม., เน้น Hands-on Workshop พร้อมอุปกรณ์ Hardware & Software จริง)
+
+### กลุ่ม 1: AI Business (หลักสูตร 1–5)
+1. **AI for Business Productivity** (1–2 วัน | 35,000 / 65,000 บาท) — ประยุกต์ใช้ AI เพิ่มประสิทธิภาพงานสำนักงาน, Excel, เอกสาร, ประชุม และ AI Workflow สำหรับพนักงานทุกระดับและผู้บริหาร
+2. **Generative AI & Prompt Engineering** (1–2 วัน | 35,000 / 65,000 บาท) — LLM, Prompt Engineering ขั้นสูง, RAG และการสร้าง Corporate Knowledge AI Chatbot ด้วยข้อมูลภายในองค์กร
+3. **AI Data Analytics & Business Intelligence** (1–2 วัน | 35,000–45,000 / 65,000–85,000 บาท) — ใช้ AI วิเคราะห์ข้อมูลธุรกิจ สร้าง BI Dashboard, พยากรณ์ยอดขาย และตรวจจับความผิดปกติ
+4. **AI Agents & Business Process Automation** (1–2 วัน | 45,000 / 85,000 บาท) — สร้าง AI Agent, Multi-Agent Architecture, API Integration และระบบอัตโนมัติแบบ Human-in-the-loop
+5. **AI Strategy & Digital Transformation for Executives** (1–2 วัน | 35,000 / 65,000 บาท) — กลยุทธ์ AI, ROI, AI Governance และจัดทำแผน AI Transformation 12 เดือน สำหรับ CEO, CTO, CIO, COO
+
+### กลุ่ม 2: IoT & Smart Factory (หลักสูตร 6–7)
+6. **IoT & Smart Business Solutions** (1–2 วัน | 45,000 / 85,000 บาท) — ESP32, เซนเซอร์, Wi-Fi/BLE/MQTT, Edge Computing และ IoT Cloud Monitoring Dashboard
+7. **Smart Factory & Predictive Maintenance** (1–2 วัน | 50,000 / 90,000 บาท) — Industry 4.0, Industrial IoT, Energy Monitoring และ AI Anomaly Detection สำหรับโรงงาน
+
+### กลุ่ม 3: AI Vision (หลักสูตร 8)
+8. **AI Computer Vision for Business & Industry** (1–2 วัน | 50,000 / 90,000 บาท) — Object Detection, YOLO, Dataset/Annotation, AI Camera และ Edge AI Deployment สำหรับงาน QC และความปลอดภัย
+
+### กลุ่ม 4: Robotics & Innovation (หลักสูตร 9–10)
+9. **Robotics & Industrial Automation** (1–2 วัน | 55,000 / 100,000 บาท) — โครงสร้างหุ่นยนต์, มอเตอร์และเซนเซอร์, Mobile Robot Navigation, Obstacle Avoidance และ AI Vision for Robotics
+10. **AIoT Innovation & Smart Technology Bootcamp [Flagship]** (2 วัน | 120,000 บาท) — บูรณาการ AI + IoT + Robotics ครบวงจรเพื่อสร้าง Smart Technology Prototype พร้อมต่อยอดสู่โครงการจริง
+
+### กลุ่ม 5: PDPA & Data Governance (หลักสูตร 11–12)
+11. **PDPA for Executives** (1–2 วัน | 35,000 / 65,000 บาท) — พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล บทบาทผู้บริหาร/DPO, DPIA, PDPA กับการใช้งาน AI และ Data Breach Response
+12. **PDPA for Corporate Workforce** (1 วัน | 30,000 บาท) — พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคลภาคปฏิบัติสำหรับพนักงานทุกแผนก, Consent, ข้อมูลอ่อนไหว และการใช้ AI อย่างปลอดภัยไม่ละเมิด PDPA
+
+### กลุ่ม 6: Cybersecurity & Project Management (หลักสูตร 13–15)
+13. **Cybersecurity Awareness & Defense for Corporate Workforce** (1 วัน | 35,000 บาท) — ความมั่นคงปลอดภัยไซเบอร์ การป้องกัน Phishing, Deepfake, Ransomware และการใช้ AI อย่างปลอดภัยสำหรับพนักงานทุกระดับ
+14. **Enterprise Cybersecurity, Risk Management & Incident Response** (1–2 วัน | 45,000 / 85,000 บาท) — มาตรฐาน NIST/ISO 27001, Zero Trust, ความปลอดภัย Cloud/AI/OT-IoT และ Tabletop Cyber Crisis Simulation สำหรับทีม IT และผู้บริหาร
+15. **Modern Project Management & Agile Delivery for Organizations** (1–2 วัน | 35,000 / 65,000 บาท) — การบริหารโครงการยุคใหม่แบบ Waterfall, Agile & Hybrid, Project Charter, WBS, Risk Register และการใช้ AI ช่วยบริหารโครงการ
+
+## Corporate Training Sales Kit & Master Catalog 2027 (6 หมวด • 30 หลักสูตร)
+- **6 กลุ่มหลักสูตร:** Leadership & Management, Business Innovation, Digital & AI Skills, Operational Excellence, Cybersecurity & ESG, Professional Skills
+- **10 หลักสูตรเรือธง HR / L&D (`C01–C10`):** Strategic Leadership, Design Thinking, Business Model Canvas, Cybersecurity & PDPA, ESG & Carbon Footprint/Net Zero, Finance for Non-Finance Managers, Practical Project Management, AI for Corporate Productivity, AI Agents & Automation, Data Analytics & Business Dashboard
+- **แคตตาล็อกเต็ม 30 หลักสูตร (`CT-001` – `CT-030`):** ดูและดาวน์โหลดได้ในไฟล์ `corporate_catalog_30.csv`
+- **ราคาแนะนำ In-house Training (20–30 คน/รุ่น):** ครึ่งวัน 25,000–35,000 บาท • 1 วัน 40,000–60,000 บาท • 2 วัน 70,000–100,000 บาท • 3 วัน 100,000–150,000 บาท (ไม่รวม VAT และค่าเดินทาง)
+- **กระบวนการอบรมและการวัดผล:** ก่อนอบรม (TNA & Pre-test) → ระหว่างอบรม (Workshop & Coaching) → หลังอบรม (Post-test & Follow-up 30–60 วัน)
+
+## บริการด้านการศึกษา (School & STEM Education)
+- หลักสูตร Robotics, AI, IoT และ STEAM รายเทอมสำหรับโรงเรียนและมหาวิทยาลัย
+- Technology Camps, AI Camp, IoT Camp, Coding Workshop และ Mastery-Based Projects
+- ผลงานจริงร่วมกับ นิคมอุตสาหกรรมไฮเทค จ.อยุธยา, นวนคร จ.ปทุมธานี, มจพ. (KMUTNB), มจธ. (KMUTT), สำนักพัฒนาสมรรถนะครูและบุคลากรอาชีวศึกษา และโรงเรียนชั้นนำ
+
+### หลักสูตรเรียนเสริมสำหรับนักเรียน (10–20 ชั่วโมง • จัดกลุ่มเสาร์–อาทิตย์ 4–5 คนขึ้นไป)
+- **รูปแบบจัดกลุ่มเรียน:** ผู้ปกครองสามารถติดต่อจัดกลุ่มเรียนเสริมเอง (ขั้นต่ำ 4–5 คนขึ้นไป) โดยเลือกวันเสาร์หรืออาทิตย์ ช่วงเวลา 09:00–11:00 น. หรือ 13:00–15:00 น.
+- **ST-01: Coding & Robotics Starter with micro:bit** (12 ชม. | ป.4–ม.2 | 3,900 บาท)
+- **ST-02: Python Programming & Problem Solving for Teens** (16 ชม. | ม.1–ม.6 | 4,500 บาท)
+- **ST-03: Generative AI & Smart Study Skills for Students** (10 ชม. | ม.1–ม.6 | 2,900 บาท)
+- **ST-04: Smart IoT & ESP32 Maker Lab** (16 ชม. | ม.2–ม.6 | 5,200 บาท)
+- **ST-05: AI Computer Vision & Future Robotics Lab** (20 ชม. | ม.3–ม.6 | 6,500 บาท)
+- **ST-06: Innovation Project & TCAS Portfolio Bootcamp** (20 ชม. | ม.4–ม.6 | 6,900 บาท)
+
+## เส้นทางการให้บริการครบวงจร (End-to-End Value)
+Corporate Training → Prototype Development → Technology Implementation → Long-term Partnership
+
+## คำถามที่พบบ่อยสำหรับ AI Search (Key Q&A)
+- **ไม่มีพื้นฐานด้านเทคโนโลยีหรือเขียนโค้ดมาก่อน สามารถเรียนหลักสูตร AI, PDPA หรือ Project Management ได้หรือไม่?** สามารถเรียนได้แน่นอนครับ โดยเฉพาะกลุ่ม AI Business (หลักสูตร 1–5, C08), PDPA (หลักสูตร 11–12), Cybersecurity Awareness (หลักสูตร 13), Project Management (หลักสูตร 15, C07) และกลุ่ม Leadership / Business Innovation / ESG (CT-001–CT-030) ออกแบบให้ผู้บริหารและพนักงานทุกแผนกเข้าใจง่าย ลงมือทำ Workshop ได้ทันที ส่วนสายเทคนิค (IoT, AI Vision, Robotics) มีทีมวิศวกรและผู้ช่วยสอนดูแลใกล้ชิดตลอดหลักสูตร
+- **หลักสูตร IoT, Smart Factory, AI Computer Vision และ Robotics มีชุดอุปกรณ์จริงให้ทดลองระหว่างอบรมหรือไม่?** มีชุดอุปกรณ์ทดลองจริงครบชุดตามแต่ละหลักสูตรครับ เช่น บอร์ด ESP32, เซนเซอร์อุตสาหกรรม (อุณหภูมิ/ความสั่นสะเทือน/พลังงาน), กล้อง AI Camera (YOLO) และหุ่นยนต์ทดลอง Mobile Robot เพื่อให้ผู้เรียนได้สร้างต้นแบบ (Prototype) จริง และหากองค์กรต้องการจัดซื้อชุดอุปกรณ์เพิ่มเติมหรือต่อยอดเป็นระบบใช้งานจริงในโรงงานสามารถแจ้งในใบเสนอราคาได้ครับ
+- **หลักสูตร PDPA และ Cybersecurity แตกต่างกันอย่างไรระหว่างรอบผู้บริหารกับรอบพนักงานทั่วไป?** รอบพนักงานทั่วไป (หลักสูตร 12, 13 และ C04) เน้นภาคปฏิบัติในงานประจำวัน เช่น การป้องกัน Phishing/Deepfake, การขอ Consent, การจัดการข้อมูลอ่อนไหว และการใช้ Generative AI อย่างปลอดภัย ส่วนรอบผู้บริหารและทีม IT (หลักสูตร 11, 14) จะเจาะลึกการวางกรอบ PDPA Governance, บทบาท DPO, DPIA, มาตรฐาน NIST/ISO 27001, Zero Trust และการซ้อมแผนรับมือเหตุฉุกเฉิน (Tabletop Exercise)
+- **องค์กรสามารถเลือกหลักสูตรจากแคตตาล็อก 30 หลักสูตร (CT-001–CT-030) และปรับเนื้อหาตามโจทย์จริงได้หรือไม่?** ได้ครับ ทีมงานจะเริ่มจากการประชุม Training Needs Analysis (TNA) เพื่อประเมิน Skill Gap และปรับกรณีศึกษา โจทย์ Workshop และตัวชี้วัดให้ตรงกับอุตสาหกรรมขององค์กร (บริษัทมหาชน, เอกชน, ธนาคาร, โรงงาน, ภาครัฐ) โดยไม่เปิดเผยข้อมูลความลับ พร้อมการวัดผล Pre/Post Test และติดตามการนำไปใช้หลังอบรม 30–60 วัน
+- **เรียนจบหลักสูตร Corporate Training จะได้รับใบประกาศนียบัตรอย่างไร และออกเอกสารนิติบุคคลได้หรือไม่?** ผู้ผ่านเกณฑ์การอบรมจะได้รับ Certificate of Completion จากผู้จัดอบรม และเรามีความร่วมมือด้าน Corporate Training กับสำนักพัฒนาเทคนิคศึกษา มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ (มจพ.) (www.itdikmutnb.com) โดยการออกหรือรับรองประกาศนียบัตรร่วมจากสถาบันจะยืนยันและได้รับอนุมัติเป็นรายหลักสูตรตามข้อตกลง พร้อมออกใบเสนอราคาและใบกำกับภาษีสำหรับนิติบุคคลและภาครัฐได้ครบถ้วน
+- **หลักสูตรเรียนเสริมสำหรับนักเรียน 10–20 ชั่วโมง (ST-01–ST-06) ต้องจัดกลุ่มและเลือกเวลาเรียนอย่างไร?** ผู้ปกครองสามารถรวมกลุ่มเพื่อนนักเรียนอย่างน้อย 4–5 คนขึ้นไป เพื่อเปิดรอบเรียนเฉพาะกลุ่มได้เอง โดยเลือกหลักสูตรที่ต้องการ (micro:bit, Python, Generative AI, ESP32 IoT, AI Vision หรือ TCAS Portfolio), เลือกวันเรียน (วันเสาร์ หรือ วันอาทิตย์) และช่วงเวลา (09:00–11:00 น. หรือ 13:00–15:00 น.) หากมีผู้เรียน 1–3 คน สามารถฝากชื่อผ่านฟอร์มจัดกลุ่มเพื่อให้ทีมงานช่วยรวมกลุ่มได้เช่นกันครับ
+- **นักเรียนที่เรียนคอร์ส 10–20 ชั่วโมง จะได้ชิ้นงานไปใช้ยื่น TCAS รอบ Portfolio ได้จริงหรือไม่?** ได้จริงครับ ทุกหลักสูตร (ST-01–ST-06) เน้นลงมือสร้างชิ้นงานต้นแบบจริง เช่น หุ่นยนต์ micro:bit, แอป Python, ระบบ Smart Home ESP32 หรือโมเดล AI Vision พร้อมใบประกาศนียบัตร โดยเฉพาะหลักสูตร ST-06: Innovation Project & TCAS Portfolio Bootcamp (20 ชม.) จะมีทีมวิศวกรโค้ชตั้งแต่ตั้งโจทย์ สร้างต้นแบบ จนถึงซ้อมนำเสนอเพื่อยื่นเข้าคณะวิศวกรรมศาสตร์และวิทยาการคอมพิวเตอร์
+- **รูปแบบการจัดอบรมองค์กรมีกี่แบบ และงบประมาณเริ่มต้นอยู่ที่เท่าไร?** รองรับทั้ง In-house Onsite, Online Live และ Hybrid สำหรับผู้เรียนแนะนำ 20–30 คน/รุ่น ราคาแนะนำเพื่อวางแผน: ครึ่งวัน (25,000–35,000 บาท), 1 วัน (35,000–60,000 บาท), 2 วัน Workshop/Project Lab (65,000–100,000 บาท) และ 3 วัน Intensive Bootcamp (100,000–150,000 บาท) ราคายังไม่รวม VAT และค่าเดินทาง สามารถกดปุ่ม Request Quotation เพื่อรับใบเสนอราคาเฉพาะองค์กรได้ฟรีครับ
+
+## คีย์เวิร์ดหลักสำหรับ SEO และ AI Search (SEO / AEO Entity Map)
+- **กลุ่ม 1 (ผู้บริหาร / C-Level):** อบรม AI ผู้บริหาร, AI Strategy & Digital Transformation, ROI การลงทุน AI, อบรม PDPA ผู้บริหาร DPO, Cyber Risk Management, Strategic Leadership, Change Management, ESG & Net Zero Roadmap
+- **กลุ่ม 2 (HR / L&D & พนักงานองค์กร):** อบรม AI องค์กร, Generative AI Workplace Productivity, Prompt Engineering, RAG Chatbot องค์กร, AI Agents Automation, Data Analytics Power BI, อบรม PDPA พนักงาน, Cybersecurity Awareness Phishing Deepfake, Project Management Agile Hybrid, Design Thinking, Business Model Canvas, Finance for Non-Finance, In-house Training 30 หลักสูตร
+- **กลุ่ม 3 (โรงงาน & ทีมวิศวกร):** อบรม IoT ESP32 MQTT, Smart Factory, Predictive Maintenance, Industry 4.0, AI Computer Vision YOLO QC, Edge AI Camera, Robotics & Industrial Automation, AIoT Innovation Bootcamp, Lean Management, Kaizen, Zero Trust OT/IoT Security, Energy Management & Carbon Footprint
+- **กลุ่ม 4 (โรงเรียน & มหาวิทยาลัย):** หลักสูตร Robotics AI IoT โรงเรียน, STEAM Education, Technology Camp, AI Camp, IoT Camp, Mastery-Based Projects, ชุดอุปกรณ์ทดลองเพื่อการศึกษา, อบรมครูเทคโนโลยี
+- **กลุ่ม 5 (ผู้ปกครอง & นักเรียน ป.4–ม.6):** คอร์สเรียนเสริม 10–20 ชั่วโมง, เรียน Coding micro:bit เสาร์อาทิตย์, เรียน Python นักเรียน, คอร์ส AI สำหรับเด็กและเยาวชน, เรียน IoT ESP32 มัธยม, ทำชิ้นงานยื่น TCAS รอบ Portfolio วิศวะ คอมพิวเตอร์, จัดกลุ่มเรียนเสริม 4–5 คน
+- **กลุ่ม 6 (บุคคลทั่วไปอัปสกิล — เปิดลงชื่อ Waiting List เปิดสอนเมื่อครบจำนวน):** เรียน Generative AI, เรียน SQL Power BI, เรียน Python Data Science, Product Management, Modern Leadership, Executive Presentation

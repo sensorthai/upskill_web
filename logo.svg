@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 132" width="420" height="132" fill="none">
+  <!-- Lightbulb + AI Brain Icon -->
+  <g transform="translate(8, 6)">
+    <!-- Lightbulb Outer Glass -->
+    <path d="M46 6 C23.5 6 7 22.8 7 44.5 C7 58.2 14.5 69.8 25.2 77.2 C28.6 79.6 30.5 83.2 30.5 87.2 L30.5 92 L61.5 92 L61.5 87.2 C61.5 83.2 63.4 79.6 66.8 77.2 C77.5 69.8 85 58.2 85 44.5 C85 22.8 68.5 6 46 6 Z"
+          stroke="#1E293B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+    <!-- Lightbulb Screw Base -->
+    <rect x="30.5" y="92" width="31" height="7" rx="2.5" stroke="#1E293B" stroke-width="2.4" fill="none"/>
+    <rect x="32.5" y="99" width="27" height="6.5" rx="2.5" stroke="#1E293B" stroke-width="2.4" fill="none"/>
+    <path d="M37 105.5 C37 111.2 41 114.5 46 114.5 C51 114.5 55 111.2 55 105.5"
+          stroke="#1E293B" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+
+    <!-- Human Head Profile (Facing Left) -->
+    <path d="M48 79 L48 73 C56.5 70.5 64 62 65.5 52 C66.2 47.5 65.5 42.5 63.5 38.2 M49 23.5 C36 22.5 25 32 24.5 44.5 L20.5 52.5 C19.8 53.8 20.6 55.2 22.1 55.5 L25 56 L25.5 63.5 C25.8 66.8 28.2 68.8 31.5 68.8 L36 68.8 L36 79 L48 79"
+          stroke="#4A5FA8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+    <!-- AI Microchip inside Brain -->
+    <rect x="37.5" y="36.5" width="20" height="20" rx="3.5" stroke="#4A5FA8" stroke-width="2" fill="none"/>
+    <!-- Chip Pins -->
+    <path d="M43 31.5 V36.5 M52 31.5 V36.5 M43 56.5 V61.5 M52 56.5 V61.5 M32.5 42 H37.5 M32.5 51 H37.5 M57.5 42 H62.5 M57.5 51 H62.5"
+          stroke="#4A5FA8" stroke-width="1.9" stroke-linecap="round"/>
+    <!-- AI Text inside Chip -->
+    <text x="47.5" y="50.5" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#1E293B" letter-spacing="0.4">AI</text>
+
+    <!-- Accent Dark Nodes -->
+    <circle cx="53" cy="22" r="3.4" fill="#0F172A"/>
+    <circle cx="67.5" cy="40.5" r="2.7" fill="#0F172A"/>
+    <circle cx="30" cy="47.5" r="2.7" fill="#0F172A"/>
+  </g>
+
+  <!-- Wordmark: UP SKILL -->
+  <g transform="translate(116, 0)">
+    <!-- Single continuous text for perfect native kerning between K, I, and L -->
+    <text x="0" y="74" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="58" font-weight="700" fill="#4B5FA6" letter-spacing="2">UP SKILL</text>
+    <!-- Signature Black Square Dot centered cleanly above the I -->
+    <rect x="184.5" y="13.5" width="12.5" height="12.5" rx="1.2" fill="#0F172A"/>
+
+    <!-- Subtitle: ACADEMY -->
+    <text x="2" y="110" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="29" font-weight="500" fill="#F85B5B" letter-spacing="4.2">ACADEMY</text>
+  </g>
+</svg>
